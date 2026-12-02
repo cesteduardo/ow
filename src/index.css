@@ -1,0 +1,10 @@
+/*
+ * Tailwind v4 — usado pelos componentes React (src/components).
+ * O scan fica restrito a src/ para que as classes do HTML estático
+ * (index.html) não virem utilitários por engano.
+ * O CSS do site (src/styles/site.css) vive na camada "site", entre o
+ * preflight (base) e os utilitários.
+ */
+@layer theme, base, site, components, utilities;
+@import "tailwindcss" source(none);
+@source "./";
